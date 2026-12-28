@@ -6,6 +6,41 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://ajstudd.github.io/spacious-releases/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Spacious 1.1.0</title>
+      <pubDate>Mon, 28 Dec 2026 10:39:35 GMT</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Added</h3>
+<ul>
+<li>Memory &amp; CPU, first built for 1.0.2, which wasn&#x27;t published. It shows what each app really uses (helpers included) and finds dev servers you forgot, and it only stops things after you confirm. Databases and AI coding sessions are shown but never offered for stopping.
+<li>Memory &amp; CPU › Overview: live CPU, memory, battery and thermal readings, with recommendations that explain what was noticed.
+<li>Memory &amp; CPU › Processes: search by name, path, PID or TCP port, sort, or expand the process tree.
+<li>Memory &amp; CPU › Projects: what each repository is running, duplicate servers, and a Protect button that blocks stopping its processes from Spacious.
+<li>Memory &amp; CPU › Background: login jobs with their resource use, and which ones macOS may restart.
+<li>Memory &amp; CPU › History: the last 24 hours, sampled once a minute while Spacious runs and kept on this Mac.
+<li>Alerts when memory is short, and when a process keeps a CPU core busy in the background for 10 minutes or more.
+<li>A notice when an app&#x27;s memory keeps growing for 15 minutes, which can mean a leak.
+<li>Profiles (Everyday, Development, Battery Saver, Meeting, Heavy Work, End of Day) change the recommendations or protect common apps. The menu describes each one as you highlight it.
+<li>Force Quit for apps, dev servers and processes, with a warning based on what that one is running.
+<li>After you stop something, Spacious compares readings and says if it came back within two minutes.
+<li>Review Trash (Clean Up): choose which Trash items to delete permanently. Anything that changed after you reviewed it is skipped.
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>The Trash is no longer part of a normal cleanup.
+<li>Only cache folders Spacious recognises are ticked. Unfamiliar ones and App Store app caches start unticked.
+<li>Homebrew and Go module cleanup are now guides, so you can check what those tools would remove.
+<li>The sidebar is one list, without the Clean and Understand headings.
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Installed command-line tools and their data (Claude Code, Codex, Node versions and others) are protected in every kind of cleanup, including when a folder that contains them is selected.
+<li>Stopping a dev server no longer includes a launcher that is also running other servers.
+</ul>]]></description>
+      <enclosure url="https://ajstudd.github.io/spacious-releases/downloads/Spacious-1.1.0.dmg" length="7702209" type="application/octet-stream" sparkle:edSignature="IHqd3tYKrTeXzHZUYX+PYXab0Nb/YVxDh82FQ9zwlfIeSbrMEcA5Qm/TB1RruYyq3pBmZscQUlJuXNY4jCaTCg=="></enclosure>
+    </item>
+    <item>
       <title>Spacious 1.0.1</title>
       <pubDate>Tue, 13 Oct 2026 11:07:06 GMT</pubDate>
       <sparkle:version>12</sparkle:version>
@@ -61,6 +96,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: MytLFnG+x3p6fTrQ8pw90W8y2oDalBCnRusAknzIg5Y/2J+d1N3c15VKHtWRWQQji0jzbDzhrhDuuRxtnEXFAg==
-length: 6581
+edSignature: h6LXi8b6f/goj1nHDc3oHlo4jI/OjuiwZfauAY+OfjT0+yJJ8Da/juNZ1u8oqI7ypyIvsrJxJl2gsKeT6jKcBw==
+length: 9530
 -->

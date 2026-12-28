@@ -1,5 +1,16 @@
 [
   {
+    "version": "1.1.0",
+    "build": 14,
+    "channel": "release",
+    "minimumSystemVersion": "14.0",
+    "file": "Spacious-1.1.0.dmg",
+    "length": 7702209,
+    "edSignature": "IHqd3tYKrTeXzHZUYX+PYXab0Nb/YVxDh82FQ9zwlfIeSbrMEcA5Qm/TB1RruYyq3pBmZscQUlJuXNY4jCaTCg==",
+    "date": "Mon, 28 Dec 2026 10:39:35 GMT",
+    "notes": "<h3>Added</h3>\n<ul>\n<li>Memory &amp; CPU, first built for 1.0.2, which wasn&#x27;t published. It shows what each app really uses (helpers included) and finds dev servers you forgot, and it only stops things after you confirm. Databases and AI coding sessions are shown but never offered for stopping.\n<li>Memory &amp; CPU \u203a Overview: live CPU, memory, battery and thermal readings, with recommendations that explain what was noticed.\n<li>Memory &amp; CPU \u203a Processes: search by name, path, PID or TCP port, sort, or expand the process tree.\n<li>Memory &amp; CPU \u203a Projects: what each repository is running, duplicate servers, and a Protect button that blocks stopping its processes from Spacious.\n<li>Memory &amp; CPU \u203a Background: login jobs with their resource use, and which ones macOS may restart.\n<li>Memory &amp; CPU \u203a History: the last 24 hours, sampled once a minute while Spacious runs and kept on this Mac.\n<li>Alerts when memory is short, and when a process keeps a CPU core busy in the background for 10 minutes or more.\n<li>A notice when an app&#x27;s memory keeps growing for 15 minutes, which can mean a leak.\n<li>Profiles (Everyday, Development, Battery Saver, Meeting, Heavy Work, End of Day) change the recommendations or protect common apps. The menu describes each one as you highlight it.\n<li>Force Quit for apps, dev servers and processes, with a warning based on what that one is running.\n<li>After you stop something, Spacious compares readings and says if it came back within two minutes.\n<li>Review Trash (Clean Up): choose which Trash items to delete permanently. Anything that changed after you reviewed it is skipped.\n</ul>\n<h3>Changed</h3>\n<ul>\n<li>The Trash is no longer part of a normal cleanup.\n<li>Only cache folders Spacious recognises are ticked. Unfamiliar ones and App Store app caches start unticked.\n<li>Homebrew and Go module cleanup are now guides, so you can check what those tools would remove.\n<li>The sidebar is one list, without the Clean and Understand headings.\n</ul>\n<h3>Fixed</h3>\n<ul>\n<li>Installed command-line tools and their data (Claude Code, Codex, Node versions and others) are protected in every kind of cleanup, including when a folder that contains them is selected.\n<li>Stopping a dev server no longer includes a launcher that is also running other servers.\n</ul>"
+  },
+  {
     "version": "1.0.1",
     "build": 12,
     "channel": "release",
